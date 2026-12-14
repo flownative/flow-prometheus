@@ -20,10 +20,10 @@ use Predis;
 use Predis\Connection\ConnectionException;
 
 /**
- * A storage which stores metrics in Redis using the phpredis PHP extension.
+ * A storage which stores metrics in Redis using the Predis client library, optionally via Redis Sentinel.
  *
- * @see http://redis.io/
- * @see https://github.com/nicolasff/phpredis
+ * @see https://redis.io/
+ * @see https://github.com/predis/predis
  */
 class RedisStorage extends AbstractStorage
 {
